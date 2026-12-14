@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="build" content="2026-12-14.1">
+  <meta name="description" content="The Last Light — an interactive anime sci-fi adventure.">
+  <title>THE LAST LIGHT</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-14.1">
+</head>
+<body>
+  <main id="movie">
+    <canvas id="screen" aria-label="Animated scene from The Last Light"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand">✦ THE LAST LIGHT</div>
+      <div class="top-right"><span id="chapter">THE EMPTY CITY</span><span id="clock">00:00 / 30:00</span></div>
+    </header>
+
+    <section id="titleScreen" class="overlay title-screen">
+      <div class="title-card">
+        <p class="eyebrow">AN INTERACTIVE ANIME ADVENTURE</p>
+        <h1>THE LAST<br><em>LIGHT</em></h1>
+        <p class="tagline">FRIENDSHIP. COURAGE. A BRIGHTER TOMORROW.</p>
+        <p class="intro">A world ruled by machines. One human left to change everything. And one robot who really needs to learn when to stop talking.</p>
+        <button id="startBtn" class="primary">START THE ADVENTURE</button>
+        <small>30-minute story · Two endings · Your choices matter</small>
+      </div>
+    </section>
+
+    <section id="dialogue" class="dialogue" aria-live="polite">
+      <div class="speaker" id="speaker">AURORA</div>
+      <p id="line">The city is quiet...</p>
+      <button id="continueBtn" class="continue">CONTINUE ▸</button>
+    </section>
+
+    <section id="choicePanel" class="overlay choice-panel" hidden>
+      <div class="choice-card">
+        <p class="eyebrow">YOUR CHOICE CHANGES THE STORY</p>
+        <h2 id="choiceTitle">What should Aurora do?</h2>
+        <div id="choiceButtons" class="choice-buttons"></div>
+      </div>
+    </section>
+
+    <section id="pausePanel" class="overlay pause-panel" hidden>
+      <div class="choice-card">
+        <h2>ADVENTURE PAUSED</h2>
+        <p>Your story is waiting.</p>
+        <button id="resumeBtn" class="primary">RESUME</button>
+        <button id="restartBtn" class="secondary">RESTART MOVIE</button>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <div class="progress-wrap"><div id="progress" class="progress"></div></div>
+      <div class="control-row">
+        <button id="pauseBtn" aria-label="Pause or resume">Ⅱ PAUSE</button>
+        <button id="soundBtn" aria-label="Toggle sound">♫ SOUND ON</button>
+        <label class="speed-label">SPEED
+          <select id="speed">
+            <option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="10">10×</option>
+          </select>
+        </label>
+        <span class="hint">Tip: use headphones for the full experience</span>
+      </div>
+    </footer>
+  </main>
+  <script src="app.js?v=2026-12-14.1"></script>
+</body>
+</html>
